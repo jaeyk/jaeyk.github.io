@@ -7,6 +7,14 @@
 # title, and place are required. Order does not matter.
 
 - start: 2026-12-09
+  end: 2026-12-11
+  type: participant
+  title: "GovAI Coalition Summit & Town Hall"
+  host: "GovAI Coalition and the City of San José"
+  url: "https://events.govtech.com/GovAI-Coalition-Summit"
+  place: "San José Convention Center, CA, USA"
+
+- start: 2026-12-09
   type: panel
   title: "InnovateUS (AI and Cybersecurity in the Public Sector for the Non-Expert)"
   url: "https://innovate-us.org/"

@@ -32,3 +32,7 @@ generate_cv/*.fdb_latexmk
 generate_cv/*.fls
 generate_cv/*.log
 generate_cv/*.out
+
+# Alternate CV versions (only the main cv_Kim is published)
+generate_cv/cv_Kim_RSF.*
+generate_cv/cv_Kim_short.*
