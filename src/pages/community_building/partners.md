@@ -55,4 +55,5 @@ The following list includes partners from ongoing and completed projects, as wel
 1. [Hispanics in Philanthropy](https://hipfunds.org/)
 1. [Hopelab](https://hopelab.org/)
 1. [Kapor Foundation](https://www.kaporcenter.org/kapor-foundation/)
+1. [Korea Foundation for Advanced Studies](https://eng.kfas.or.kr/)
 1. [Public Benefit Innovation Fund](https://www.publicbenefitinnovationfund.org/)

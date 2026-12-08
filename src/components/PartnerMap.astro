@@ -1,7 +1,7 @@
 ---
 // Applied project partners on a US map, drawn as SVG at build time (no
 // JavaScript in the browser). Data: src/data/partners.yaml.
-import { geoAlbersUsa, geoPath } from 'd3-geo';
+import { geoAlbersUsa, geoContains, geoPath } from 'd3-geo';
 import { feature, mesh } from 'topojson-client';
 import type { GeometryCollection, Topology } from 'topojson-specification';
 import us from 'us-atlas/states-10m.json';
@@ -48,7 +48,11 @@ const borders = path(mesh(topo, topo.objects.states, (a, b) => a !== b)) ?? '';
 
 // Organizations in the same city sit in a small ring around it, one dot each.
 const cities = new Map<string, Partner[]>();
-for (const p of partners) cities.set(`${p.lat},${p.lng}`, [...(cities.get(`${p.lat},${p.lng}`) ?? []), p]);
+for (const p of partners) {
+  if (!Number.isFinite(p.lng) || !Number.isFinite(p.lat) || !geoContains(nation, [p.lng, p.lat])) continue;
+  const key = `${p.lat},${p.lng}`;
+  cities.set(key, [...(cities.get(key) ?? []), p]);
+}
 const places = [...cities.values()].map((orgs) => {
   const [cx, cy] = projection([orgs[0].lng, orgs[0].lat]) ?? [NaN, NaN];
   const ring = orgs.length > 1 ? 6 : 0;
