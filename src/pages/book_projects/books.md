@@ -58,7 +58,7 @@ Sample chapters are available upon request. I plan to complete the first draft b
 
 **Table of Contents**
 
-- *Policy Explains Technology, Not the Other Way Around*
+- *The American State Is Hollower Than You Think*
 - *Part I. The Political Economy of the American Contracting State*
   - Chapter 1: Why Everybody Secretly Hates Competition
   - Chapter 2: Why Vendor Lock-in Makes Human-Centered Government Difficult
