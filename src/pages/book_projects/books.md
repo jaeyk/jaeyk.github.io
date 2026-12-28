@@ -34,7 +34,7 @@ Drawing on original data from both local administrators and community organizers
 
 <div class="callout callout-note callout-simple ">
 
-Sample chapters are available upon request. I plan to complete the first draft by 2026 and will schedule book workshops in Spring 2027 (UC Berkeley and elsewhere).
+The full manuscript is ready and available upon request. I plan to schedule book workshops in Spring 2027 (UC Berkeley and elsewhere).
 
 </div>
 
