@@ -54,7 +54,7 @@ The full manuscript is ready and available upon request. I plan to schedule book
 
 <span class="book-label">Book project 2</span>
 
-### Inefficienct and Unjust: Power, Inequality, and Resistance in the American AI Contracting State
+### Inefficienct and Unjust: Power, Inequality, and Resistance in the American Contracting State
 
 **Table of Contents**
 
