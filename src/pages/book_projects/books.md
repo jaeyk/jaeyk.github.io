@@ -14,6 +14,13 @@ title: "Book"
 
 Based on my [dissertation](https://escholarship.org/content/qt3531f8fr/qt3531f8fr.pdf).
 
+<div class="callout callout-note">
+<div class="callout-header">Full manuscript ready</div>
+
+The full manuscript is ready and available upon request: [email me](mailto:jaekim@unc.edu?subject=Unseen%20and%20Uncounted%20manuscript). I plan to schedule book workshops in Spring 2027 (UC Berkeley and elsewhere).
+
+</div>
+
 - Interviewed by [Scope Conditions podcast](https://www.scopeconditionspodcast.com/episodes/episode-34-comparing-asian-coalitions-across-three-chinatowns-with-jae-yeon-kim?fbclid=IwAR1_zGE57lmVDhg8uQA8FfDbdzOybB704Q2m0VQkkhfWtB7Asj29I_-mxPM)
 
 - Winner of the 2022 Best Dissertation Award, Urban and Local Politics, APSA
@@ -31,12 +38,6 @@ Based on my [dissertation](https://escholarship.org/content/qt3531f8fr/qt3531f8f
 Faced with exclusion from official categories, government statistics, and resource allocation decisions, ethnic elites reinvented their groups. They coined new panethnic labels, built coalitions across national origin lines, and established civic organizations that rendered their communities legible to the state. These bottom-up efforts reduced classification costs for local government agencies in delivering policies. Over time, these strategies scaled upward, influencing federal classification schemes and institutionalizing panethnic categories such as “Asian American” and “Latino.”
 
 Drawing on original data from both local administrators and community organizers, the book traces the development of policies governing diverse low-income populations at the subnational, national, and transnational levels during the postwar period of American political development. Governing diversity pushes the limits of state capacity because it requires more and better information. When obtaining such information is difficult, one option is to borrow capacity from communities.
-
-<div class="callout callout-note callout-simple ">
-
-The full manuscript is ready and available upon request. I plan to schedule book workshops in Spring 2027 (UC Berkeley and elsewhere).
-
-</div>
 
 **Table of Contents**
 
