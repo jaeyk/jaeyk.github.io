@@ -37,7 +37,7 @@ The full manuscript is ready and available upon request: [email me](mailto:jaeki
 
 Faced with exclusion from official categories, government statistics, and resource allocation decisions, ethnic elites reinvented their groups. They coined new panethnic labels, built coalitions across national origin lines, and established civic organizations that rendered their communities legible to the state. These bottom-up efforts reduced classification costs for local government agencies in delivering policies. Over time, these strategies scaled upward, influencing federal classification schemes and institutionalizing panethnic categories such as “Asian American” and “Latino.”
 
-Drawing on original data from both local administrators and community organizers, the book traces the development of policies governing diverse low-income populations at the subnational, national, and transnational levels during the postwar period of American political development. Governing diversity pushes the limits of state capacity because it requires more and better information. When obtaining such information is difficult, one option is to borrow capacity from communities.
+Drawing on original archival research, quantitative, and computational analyses, the book traces the development of urban and social policies governing non-Black immigrant populations in postwar America from comparative, historical, and transnational perspectives. Governing diversity pushes the limits of state capacity because it requires more and better information about target populations. When such information is difficult to obtain, one option for the state is to borrow capacity from communities, thereby reducing classification cost.
 
 **Table of Contents**
 
